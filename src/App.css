@@ -1,0 +1,259 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  padding: 0;
+  min-height: 100%;
+  width: 100%;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f5f5f5;
+}
+
+.app-container {
+  min-height: 100vh;
+  padding: 40px 20px;
+}
+
+.form-card {
+  width: 100%;
+  max-width: 900px;
+  margin: 0 auto;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 12px;
+  box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+  overflow: hidden;
+}
+
+h1 {
+  margin-top: 0;
+  margin-bottom: 24px;
+  font-size: 28px;
+  color: #111;
+}
+
+.form-group {
+  margin-bottom: 20px;
+}
+
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+input[type='text'] {
+  width: 100%;
+  padding: 10px 12px;
+  font-size: 14px;
+  border: 1px solid #d0d7de;
+  border-radius: 8px;
+  background: #fff;
+  color: #000;
+}
+
+input::placeholder {
+  color: #888;
+}
+
+.hidden-file-input {
+  display: none;
+}
+
+.file-upload-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  flex-wrap: wrap;
+}
+
+.file-upload-btn {
+  border: none;
+  padding: 12px 18px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #222;
+  color: #fff;
+}
+
+.file-upload-btn:hover {
+  opacity: 0.92;
+}
+
+.selected-file-name {
+  font-size: 14px;
+  color: #333;
+}
+
+.checkbox-group {
+  margin-bottom: 12px;
+}
+
+.checkbox-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-weight: 500;
+  margin-bottom: 0;
+  cursor: pointer;
+  color: #111;
+}
+
+.checkbox-label input[type='checkbox'] {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  padding: 0;
+  flex: 0 0 auto;
+  appearance: auto;
+  accent-color: #ffffff;
+  background: #ffffff;
+}
+
+.helper-text {
+  margin-bottom: 20px;
+  font-size: 13px;
+  color: #555;
+  line-height: 1.5;
+}
+
+.submit-btn {
+  border: none;
+  padding: 12px 18px;
+  font-size: 14px;
+  border-radius: 8px;
+  cursor: pointer;
+  background: #222;
+  color: #fff;
+}
+
+.submit-btn:hover {
+  opacity: 0.92;
+}
+
+.editor-wrapper {
+  width: 100%;
+  overflow: hidden;
+}
+
+.ck-editor {
+  width: 100%;
+  max-width: 100%;
+}
+
+.ck-editor__main {
+  width: 100%;
+  max-width: 100%;
+}
+
+.ck-editor__editable_inline {
+  height: 300px;
+  max-height: 300px;
+  overflow-y: auto;
+  overflow-x: auto;
+}
+
+.ck-content figure.table {
+  display: block;
+  overflow-x: auto;
+  max-width: 100%;
+}
+
+.ck-content table {
+  width: max-content;
+  min-width: 100%;
+}
+
+@media (max-width: 768px) {
+  .app-container {
+    padding: 20px 12px;
+  }
+
+  .form-card {
+    padding: 18px;
+  }
+}
+
+.radio-group {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+
+.radio-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 500;
+  margin-bottom: 0;
+  cursor: pointer;
+  color: #111;
+}
+
+.radio-label input[type='radio'] {
+  margin: 0;
+  accent-color: #222;
+}
+
+.ck-content pre {
+  white-space: pre-wrap;
+  word-break: break-word;
+  font-family: monospace;
+}
+
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.55);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+}
+
+.modal {
+  background: white;
+  width: 700px;
+  max-width: 90%;
+  border-radius: 10px;
+  padding: 25px;
+  box-shadow: 0 10px 40px rgba(0,0,0,0.25);
+}
+
+.modal h2 {
+  margin-top: 0;
+}
+
+.html-output {
+  background: #f6f6f6;
+  padding: 15px;
+  border-radius: 6px;
+  max-height: 350px;
+  overflow: auto;
+  font-family: monospace;
+  font-size: 13px;
+  color: #111;
+}
+
+.modal-close-btn {
+  margin-top: 15px;
+  border: none;
+  padding: 10px 16px;
+  border-radius: 6px;
+  background: #222;
+  color: white;
+  cursor: pointer;
+}
